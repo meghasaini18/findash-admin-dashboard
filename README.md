@@ -4,11 +4,6 @@ A responsive admin dashboard built with HTML, CSS, and vanilla JavaScript.
 
 FinDash is a frontend dashboard project focused on building real-world UI interactions and practicing how static HTML/CSS interfaces can be transformed into dynamic web applications using JavaScript.
 
-## 🚀 Live Demo
-
-[View Live Demo](#)
-
-
 ## ✨ Features
 
 ### Dashboard
